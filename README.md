@@ -11,7 +11,7 @@ Upload these files to the root of the DDJ GitHub repository. A static host (e.g.
 - Confirm Kansas approval of the LLC, phone number (620) 521-7006 and that info@ddjlogistic.com can receive email.
 - Confirm privacy notice against actual hosting and data handling.
 - Quote form uses mailto only; no backend, database or message delivery guarantee.
-- Freight services and equipment are described as planned, with illustrative asset labels. Update only after insurance, applicable authority and real equipment are in place.
+- Freight inquiries are welcome. Do not represent specific fleet ownership, carrier authority or service availability as confirmed until verified. Illustrative asset labels remain in place.
 - Driver inquiries are expressions of interest only.
 
 ## SEO
